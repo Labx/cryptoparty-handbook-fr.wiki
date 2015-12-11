@@ -59,7 +59,7 @@
 
     * VPN (06)
     
-        * Traduit : Non
+        * Traduit : En cours ...
         * Revu : Non
 
 3. Publishing and distribution (Ch03)
@@ -266,7 +266,7 @@
     
     * Installing CSIPSimple (00)
          
-        * Traduit : Non
+        * Traduit : En cours ...
         * Revu : Non
 
 12. Instant messaging encryption (Ch12)
