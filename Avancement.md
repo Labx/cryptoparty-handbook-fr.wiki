@@ -106,6 +106,7 @@
          
         * Traduit : Non
         * Revu : Non
+
 6. Email encryption (Ch06)
     
     * Introducing email encryption (00)
@@ -148,7 +149,7 @@
         * Traduit : Non
         * Revu : Non
 
- 7. Safer browsing (Ch07)
+7. Safer browsing (Ch07)
     
     * Why Firefox (00)
          
