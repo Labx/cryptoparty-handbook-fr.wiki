@@ -83,12 +83,12 @@
     
     * Secure Calls (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Secure SMS (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 5. Basic Email Security (Ch05)
     
