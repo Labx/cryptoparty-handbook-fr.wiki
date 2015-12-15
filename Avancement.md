@@ -44,7 +44,7 @@
     
     * Accounts and security (03)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Tracking (04)
