@@ -54,12 +54,12 @@
 
     * Anonymity (05)
 
-        * Traduit : En cours ...
+        * Traduit : Oui
         * Revu : Non
 
     * VPN (06)
     
-        * Traduit : En cours ...
+        * Traduit : Oui
         * Revu : Non
 
 3. Publishing and distribution (Ch03)
