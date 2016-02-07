@@ -195,12 +195,12 @@
     
     * Keeping passwords safe (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Installing Keepass (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Encrypting passwords with a password manager (02)
