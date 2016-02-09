@@ -285,10 +285,10 @@
 
     * Downloading i2p torrent(01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Onionshare (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
