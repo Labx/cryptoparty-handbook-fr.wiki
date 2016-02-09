@@ -205,7 +205,7 @@
 
     * Encrypting passwords with a password manager (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
 9. Using VPN (Ch09)
@@ -273,14 +273,14 @@
     
     * Setting up encrypted messaging (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
 13. Secure file sharing (Ch13)
     
     * Installing i2p on Ubuntu (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Downloading i2p torrent(01)
