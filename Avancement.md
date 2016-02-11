@@ -153,32 +153,32 @@
     
     * Why Firefox (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Accessing Firefox on Ubuntu (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Accessing Firefox on Mac OSX (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Accessing Firefox on Windows (03)
         
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Extending Firefox (04)
  
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Proxy settings (05)  
         
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
    
     * Using Tor (06)
