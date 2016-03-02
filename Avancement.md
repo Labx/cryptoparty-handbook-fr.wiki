@@ -183,12 +183,12 @@
    
     * Using Tor (06)
  
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Extending Chrome (07)
 
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
 8. Passwords (Ch08)
