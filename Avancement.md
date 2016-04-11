@@ -66,12 +66,12 @@
     
     * Publishing anonymously (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Anonymous email (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * File sharing (02)
