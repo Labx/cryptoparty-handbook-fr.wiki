@@ -76,7 +76,7 @@
 
     * File sharing (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
 4. Secure calls and SMS (Ch04)
@@ -94,7 +94,7 @@
     
     * Start using Thunderbird (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Setting up secure connections (01)
