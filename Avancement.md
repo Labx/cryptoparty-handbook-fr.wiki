@@ -99,12 +99,12 @@
 
     * Setting up secure connections (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Some additional security settings (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
 6. Email encryption (Ch06)
