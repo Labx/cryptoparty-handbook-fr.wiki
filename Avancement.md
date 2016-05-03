@@ -111,22 +111,22 @@
     
     * Introducing email encryption (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Installing GPG on Windows (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Installing GPG on OSX (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Installing GPG on Ubuntu (03)
         
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Installing GPG on Android (04)
@@ -136,7 +136,7 @@
     
     * Creating your GPG keys (05)  
         
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
    
     * Daily GPG usage (06)
