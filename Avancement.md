@@ -131,7 +131,7 @@
     
     * Installing GPG on Android (04)
  
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Creating your GPG keys (05)  
