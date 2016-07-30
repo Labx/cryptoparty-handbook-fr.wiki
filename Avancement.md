@@ -141,12 +141,12 @@
    
     * Daily GPG usage (06)
  
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * Webmail and GPG (07)
 
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
 7. Safer browsing (Ch07)
@@ -212,27 +212,27 @@
     
     * Getting setting up and testing a VPN account (00)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * VPN on Ubuntu (01)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
     * VPN on OSX (02)
          
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * VPN on Windows (03)
         
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
     
     * Make sure it works (04)
  
-        * Traduit : Non
+        * Traduit : Oui
         * Revu : Non
 
 10. Disk encryption (Ch10)
